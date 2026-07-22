@@ -185,10 +185,12 @@ AI-Driver-Safety-Monitoring-System
 
 ## Grafana Dashboard
 
+http://localhost:3000/d/adlh555/driver-safety-dashboard?orgId=1&from=now-30m&to=now&timezone=browser&refresh=5s
 <img width="1534" height="806" alt="Screenshot 2026-07-22 151208" src="https://github.com/user-attachments/assets/fcc872fd-a568-4295-8258-c40b6f6bcae7" />
 <img width="1541" height="724" alt="Screenshot 2026-07-22 151229" src="https://github.com/user-attachments/assets/59728ae3-4947-4eca-a806-a215b8ba4ea2" />
 
 ## Node-RED Flow
+http://127.0.0.1:1880/#flow/e9fe565a936363f6
 <img width="1711" height="852" alt="image" src="https://github.com/user-attachments/assets/42a2e149-f627-4965-af44-2cf04c45d59e" />
 
 ---
